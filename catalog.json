@@ -1,0 +1,501 @@
+{
+  "packName": "La Viesta Modpack",
+  "serverIp": "play.laviesta.my.id",
+  "loader": "Fabric",
+  "categories": [
+    {
+      "id": "core",
+      "name": "Wajib (Core & Library)",
+      "color": "#22c55e"
+    },
+    {
+      "id": "performance",
+      "name": "Performa (FPS Boost)",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "qol",
+      "name": "Quality of Life (QoL)",
+      "color": "#facc15"
+    },
+    {
+      "id": "visual",
+      "name": "Visual & Suasana",
+      "color": "#c084fc"
+    },
+    {
+      "id": "gameplay",
+      "name": "Gameplay & Konten",
+      "color": "#f97316"
+    }
+  ],
+  "versions": [
+    "1.21.11"
+  ],
+  "modsByVersion": {
+    "1.21.11": [
+      {
+        "filename": "AccurateBlockPlacement-Reborn-1.4.4+mc-1.21.9-1.21.11.jar",
+        "path": "mods/1.21.11/AccurateBlockPlacement-Reborn-1.4.4+mc-1.21.9-1.21.11.jar",
+        "id": "accurateblockplacement",
+        "name": "Accurate Block Placement",
+        "version": "1.4.4+mc-1.21.9-1.21.11",
+        "description": "Build at super speed with your bare hands!",
+        "category": "qol",
+        "required": false,
+        "sizeKB": 45.4
+      },
+      {
+        "filename": "appleskin-fabric-mc1.21.11-3.0.8.jar",
+        "path": "mods/1.21.11/appleskin-fabric-mc1.21.11-3.0.8.jar",
+        "id": "appleskin",
+        "name": "AppleSkin",
+        "version": "3.0.8+mc1.21.11",
+        "description": "Adds various food-related HUD improvements",
+        "category": "qol",
+        "required": false,
+        "sizeKB": 175.9
+      },
+      {
+        "filename": "ArmorTrimItemFix-fabric-1.21.11-2.1.5.jar",
+        "path": "mods/1.21.11/ArmorTrimItemFix-fabric-1.21.11-2.1.5.jar",
+        "id": "armortrimitemfix",
+        "name": "Armor Trim Item Fix",
+        "version": "2.1.5",
+        "description": "Trimmed armor items in Minecraft display one of four generic trim textures for every item, no matter what trim you put on an item the texture is always the same. This mod fixes that by adding more item trim textures that change depending on the trim applied",
+        "category": "visual",
+        "required": false,
+        "sizeKB": 310.1
+      },
+      {
+        "filename": "blur-fabric-6.3.0+1.21.11.jar",
+        "path": "mods/1.21.11/blur-fabric-6.3.0+1.21.11.jar",
+        "id": "blur",
+        "name": "Blur+",
+        "version": "6.3.0",
+        "description": "Various enhancements for the blur effect behind Minecraft GUIs",
+        "category": "visual",
+        "required": false,
+        "sizeKB": 203.2
+      },
+      {
+        "filename": "cicada-lib-0.14.3+1.21.9-1.21.10.jar",
+        "path": "mods/1.21.11/cicada-lib-0.14.3+1.21.9-1.21.10.jar",
+        "id": "cicada",
+        "name": "CICADA",
+        "version": "0.14.3+1.21.9-1.21.10",
+        "description": "Confusing, Interesting and Considerably Agnostic Development Aid",
+        "category": "core",
+        "required": true,
+        "sizeKB": 372.7
+      },
+      {
+        "filename": "cloth-config-21.11.153-fabric.jar",
+        "path": "mods/1.21.11/cloth-config-21.11.153-fabric.jar",
+        "id": "cloth-config",
+        "name": "Cloth Config v20",
+        "version": "21.11.153",
+        "description": "An API for config screens.",
+        "category": "core",
+        "required": true,
+        "sizeKB": 1121.5
+      },
+      {
+        "filename": "continuity-3.0.1-beta.1+1.21.11.jar",
+        "path": "mods/1.21.11/continuity-3.0.1-beta.1+1.21.11.jar",
+        "id": "continuity",
+        "name": "Continuity",
+        "version": "3.0.1-beta.1+1.21.11",
+        "description": "Continuity is a Minecraft mod that allows resource packs that use the OptiFine connected textures format, OptiFine emissive textures format (only for blocks and item models), or OptiFine custom block layers format to work without OptiFine.",
+        "category": "visual",
+        "required": false,
+        "sizeKB": 973.8
+      },
+      {
+        "filename": "Controlling-fabric-1.21.11-29.0.1.jar",
+        "path": "mods/1.21.11/Controlling-fabric-1.21.11-29.0.1.jar",
+        "id": "controlling",
+        "name": "Controlling",
+        "version": "29.0.1",
+        "description": "Adds the ability to search for keybinds using their name in the KeyBinding menu, this allows players to easily find a key binding in the menu.",
+        "category": "qol",
+        "required": false,
+        "sizeKB": 81.3
+      },
+      {
+        "filename": "DetailArmorBarReconstructed-5.2.1+1.21.9_11-fabric.jar",
+        "path": "mods/1.21.11/DetailArmorBarReconstructed-5.2.1+1.21.9_11-fabric.jar",
+        "id": "detailabreconst",
+        "name": "Detail Armor Bar Reconstructed",
+        "version": "5.2.1+1.21.9_11-fabric",
+        "description": "Show more details of armors in Armor bar!",
+        "category": "visual",
+        "required": false,
+        "sizeKB": 112.9
+      },
+      {
+        "filename": "dynamic-fps-3.11.6+minecraft-1.21.11-fabric.jar",
+        "path": "mods/1.21.11/dynamic-fps-3.11.6+minecraft-1.21.11-fabric.jar",
+        "id": "dynamic_fps",
+        "name": "Dynamic FPS",
+        "version": "3.11.6",
+        "description": "Reduce resource usage while Minecraft is in the background or idle.",
+        "category": "performance",
+        "required": false,
+        "sizeKB": 214.8
+      },
+      {
+        "filename": "entity_model_features-3.2.4-1.21.11-fabric.jar",
+        "path": "mods/1.21.11/entity_model_features-3.2.4-1.21.11-fabric.jar",
+        "id": "entity_model_features",
+        "name": "Entity Model Features",
+        "version": "3.2.4",
+        "description": "This is an expansion of the ETF mod, it adds support for OptiFine format Custom Entity Model (CEM) resource packs.\nWhile still allowing you to disable this to use a different model mod :)",
+        "category": "visual",
+        "required": false,
+        "sizeKB": 567.7
+      },
+      {
+        "filename": "entity_texture_features_1.21.11-fabric-7.1.jar",
+        "path": "mods/1.21.11/entity_texture_features_1.21.11-fabric-7.1.jar",
+        "id": "entity_texture_features",
+        "name": "Entity Texture Features",
+        "version": "7.1",
+        "description": "Adds support for resource-pack driven features for entity textures including some OptiFine features\nSupports OptiFine:\n - Random & Custom textures\n - Emissive textures\nWith more features such as:\n - Blinking textures\n - Player Skin support",
+        "category": "visual",
+        "required": false,
+        "sizeKB": 727.5
+      },
+      {
+        "filename": "entityculling-fabric-1.10.2-mc1.21.11.jar",
+        "path": "mods/1.21.11/entityculling-fabric-1.10.2-mc1.21.11.jar",
+        "id": "entityculling",
+        "name": "EntityCulling",
+        "version": "1.10.2",
+        "description": "This mod uses async path-tracing to hide Tiles/Entities that are not visible.",
+        "category": "performance",
+        "required": false,
+        "sizeKB": 1566.6
+      },
+      {
+        "filename": "fabric-api-0.141.4+1.21.11.jar",
+        "path": "mods/1.21.11/fabric-api-0.141.4+1.21.11.jar",
+        "id": "fabric-api",
+        "name": "Fabric API",
+        "version": "0.141.4+1.21.11",
+        "description": "Core API module providing key hooks and intercompatibility features.",
+        "category": "core",
+        "required": true,
+        "sizeKB": 2356.8
+      },
+      {
+        "filename": "fabric-language-kotlin-1.13.12+kotlin.2.4.0.jar",
+        "path": "mods/1.21.11/fabric-language-kotlin-1.13.12+kotlin.2.4.0.jar",
+        "id": "fabric-language-kotlin",
+        "name": "Fabric Language Kotlin",
+        "version": "1.13.12+kotlin.2.4.0",
+        "description": "Fabric language module for Kotlin.",
+        "category": "core",
+        "required": true,
+        "sizeKB": 7887.5
+      },
+      {
+        "filename": "freecam-fabric-1.4.0+mc1.21.11.jar",
+        "path": "mods/1.21.11/freecam-fabric-1.4.0+mc1.21.11.jar",
+        "id": "freecam",
+        "name": "Freecam",
+        "version": "1.4.0",
+        "description": "A highly customizable freecam mod.",
+        "category": "qol",
+        "required": false,
+        "sizeKB": 1115.7
+      },
+      {
+        "filename": "Gamma-Utils-2.5.10+mc1.21.11.jar",
+        "path": "mods/1.21.11/Gamma-Utils-2.5.10+mc1.21.11.jar",
+        "id": "gammautils",
+        "name": "Gamma Utils",
+        "version": "2.5.10",
+        "description": "Gamma / Brightness / Night Vision mod, making it easy to see in the dark.",
+        "category": "qol",
+        "required": false,
+        "sizeKB": 99.6
+      },
+      {
+        "filename": "ImmediatelyFast-Fabric-1.14.2+1.21.11.jar",
+        "path": "mods/1.21.11/ImmediatelyFast-Fabric-1.14.2+1.21.11.jar",
+        "id": "immediatelyfast",
+        "name": "ImmediatelyFast",
+        "version": "1.14.2+1.21.11",
+        "description": "Speed up and optimize immediate mode rendering in Minecraft",
+        "category": "performance",
+        "required": false,
+        "sizeKB": 303.2
+      },
+      {
+        "filename": "InventoryProfilesNext-fabric-1.21.11-2.2.6.jar",
+        "path": "mods/1.21.11/InventoryProfilesNext-fabric-1.21.11-2.2.6.jar",
+        "id": "inventoryprofilesnext",
+        "name": "Inventory Profiles Next",
+        "version": "2.2.6",
+        "description": "Inventory Profiles Next",
+        "category": "qol",
+        "required": false,
+        "sizeKB": 1300.1
+      },
+      {
+        "filename": "iris-fabric-1.10.7+mc1.21.11.jar",
+        "path": "mods/1.21.11/iris-fabric-1.10.7+mc1.21.11.jar",
+        "id": "iris",
+        "name": "Iris",
+        "version": "1.10.7+mc1.21.11",
+        "description": "A modern shaders mod for Minecraft intended to be compatible with existing OptiFine shader packs",
+        "category": "visual",
+        "required": false,
+        "sizeKB": 2741.7
+      },
+      {
+        "filename": "Jade-1.21.11-Fabric-21.1.6.jar",
+        "path": "mods/1.21.11/Jade-1.21.11-Fabric-21.1.6.jar",
+        "id": "jade",
+        "name": "Jade",
+        "version": "21.1.6+fabric",
+        "description": "Minecraft mod shows what you are looking at. (Hwyla fork)",
+        "category": "qol",
+        "required": false,
+        "sizeKB": 928.2
+      },
+      {
+        "filename": "jei-1.21.11-fabric-27.4.0.24.jar",
+        "path": "mods/1.21.11/jei-1.21.11-fabric-27.4.0.24.jar",
+        "id": "jei",
+        "name": "Just Enough Items",
+        "version": "27.4.0.24",
+        "description": "JEI is an item and recipe viewing mod for Minecraft, built from the ground up for stability and performance.",
+        "category": "qol",
+        "required": false,
+        "sizeKB": 1495.4
+      },
+      {
+        "filename": "journeymap-fabric-1.21.11-6.0.0-beta.86.jar",
+        "path": "mods/1.21.11/journeymap-fabric-1.21.11-6.0.0-beta.86.jar",
+        "id": "journeymap",
+        "name": "Journeymap",
+        "version": "1.21.11-6.0.0-beta.86",
+        "description": "JourneyMap: Real-time map in-game or in a web browser as you explore. JourneyMap API: v2.0.0-1.21.11. Built: 2026-06-10-18:55:45.",
+        "category": "qol",
+        "required": false,
+        "sizeKB": 4085.2
+      },
+      {
+        "filename": "libIPN-fabric-1.21.11-6.6.3.jar",
+        "path": "mods/1.21.11/libIPN-fabric-1.21.11-6.6.3.jar",
+        "id": "libipn",
+        "name": "libIPN",
+        "version": "6.6.3",
+        "description": "Inventory Profiles Next Settings and GUI Library",
+        "category": "core",
+        "required": true,
+        "sizeKB": 620.4
+      },
+      {
+        "filename": "lithium-fabric-0.21.4+mc1.21.11.jar",
+        "path": "mods/1.21.11/lithium-fabric-0.21.4+mc1.21.11.jar",
+        "id": "lithium",
+        "name": "Lithium",
+        "version": "0.21.4+mc1.21.11",
+        "description": "Lithium is a free and open-source optimization mod for Minecraft which makes a wide range of performance improvements to the game.",
+        "category": "performance",
+        "required": false,
+        "sizeKB": 879.4
+      },
+      {
+        "filename": "malilib-fabric-1.21.11-0.27.12.jar",
+        "path": "mods/1.21.11/malilib-fabric-1.21.11-0.27.12.jar",
+        "id": "malilib",
+        "name": "MaLiLib",
+        "version": "0.27.12",
+        "description": "A library mod required by masa's client-side mods",
+        "category": "core",
+        "required": true,
+        "sizeKB": 1921.3
+      },
+      {
+        "filename": "modmenu-17.0.0.jar",
+        "path": "mods/1.21.11/modmenu-17.0.0.jar",
+        "id": "modmenu",
+        "name": "Mod Menu",
+        "version": "17.0.0",
+        "description": "Adds a mod menu to view the list of mods you have installed.",
+        "category": "core",
+        "required": true,
+        "sizeKB": 1089.7
+      },
+      {
+        "filename": "MouseTweaks-fabric-mc1.21.11-2.30.jar",
+        "path": "mods/1.21.11/MouseTweaks-fabric-mc1.21.11-2.30.jar",
+        "id": "mousetweaks",
+        "name": "Mouse Tweaks",
+        "version": "2.30",
+        "description": "A mod that enhances the inventory management by adding various additional functions to the usual mouse buttons.",
+        "category": "qol",
+        "required": false,
+        "sizeKB": 73.8
+      },
+      {
+        "filename": "optigui-2.3.0-beta.10+1.21.9.jar",
+        "path": "mods/1.21.11/optigui-2.3.0-beta.10+1.21.9.jar",
+        "id": "optigui",
+        "name": "OptiGUI",
+        "version": "2.3.0-beta.10+1.21.9",
+        "description": "Blazing fast custom GUI textures on Fabric and Quilt with built-in OptiFine custom GUI resource pack support",
+        "category": "visual",
+        "required": false,
+        "sizeKB": 597.2
+      },
+      {
+        "filename": "owo-lib-0.13.0+1.21.11.jar",
+        "path": "mods/1.21.11/owo-lib-0.13.0+1.21.11.jar",
+        "id": "owo",
+        "name": "oωo",
+        "version": "0.13.0+1.21.11",
+        "description": "yes its bad i know thanks",
+        "category": "core",
+        "required": true,
+        "sizeKB": 2202.1
+      },
+      {
+        "filename": "PresenceFootsteps-1.12.3+1.21.11.jar",
+        "path": "mods/1.21.11/PresenceFootsteps-1.12.3+1.21.11.jar",
+        "id": "presencefootsteps",
+        "name": "Presence Footsteps",
+        "version": "1.12.3+1.21.11",
+        "description": "An overly complicated sound mod.",
+        "category": "visual",
+        "required": false,
+        "sizeKB": 5619.1
+      },
+      {
+        "filename": "Searchables-fabric-1.21.11-1.0.4.jar",
+        "path": "mods/1.21.11/Searchables-fabric-1.21.11-1.0.4.jar",
+        "id": "searchables",
+        "name": "Searchables",
+        "version": "1.0.4",
+        "description": "A library mod to facilitate adding search bars with auto complete and search types.",
+        "category": "core",
+        "required": true,
+        "sizeKB": 78.0
+      },
+      {
+        "filename": "shulkerboxtooltip-fabric-5.2.16+1.21.11.jar",
+        "path": "mods/1.21.11/shulkerboxtooltip-fabric-5.2.16+1.21.11.jar",
+        "id": "shulkerboxtooltip",
+        "name": "Shulker Box Tooltip",
+        "version": "5.2.16+1.21.11",
+        "description": "What's in my shulker box?",
+        "category": "qol",
+        "required": false,
+        "sizeKB": 380.1
+      },
+      {
+        "filename": "silk-all-1.11.5.jar",
+        "path": "mods/1.21.11/silk-all-1.11.5.jar",
+        "id": "silk-all",
+        "name": "Silk (All modules)",
+        "version": "1.11.5",
+        "description": "Silk is a Minecraft API for Kotlin",
+        "category": "core",
+        "required": true,
+        "sizeKB": 871.0
+      },
+      {
+        "filename": "smoothgui-fabric-1.21.10-1.1.0.jar",
+        "path": "mods/1.21.11/smoothgui-fabric-1.21.10-1.1.0.jar",
+        "id": "smoothgui",
+        "name": "SmoothGui",
+        "version": "1.1.0",
+        "description": "Adds animation to gui opening.",
+        "category": "visual",
+        "required": false,
+        "sizeKB": 174.2
+      },
+      {
+        "filename": "sodium-extra-fabric-0.8.3+mc1.21.11.jar",
+        "path": "mods/1.21.11/sodium-extra-fabric-0.8.3+mc1.21.11.jar",
+        "id": "sodium-extra",
+        "name": "Sodium Extra",
+        "version": "0.8.3+mc1.21.11",
+        "description": "Features that shouldn't be in Sodium.",
+        "category": "performance",
+        "required": false,
+        "sizeKB": 385.0
+      },
+      {
+        "filename": "sodium-fabric-0.8.12+mc1.21.11.jar",
+        "path": "mods/1.21.11/sodium-fabric-0.8.12+mc1.21.11.jar",
+        "id": "sodium",
+        "name": "Sodium",
+        "version": "0.8.12+mc1.21.11",
+        "description": "Sodium is a powerful rendering engine for Minecraft which greatly improves frame rates and micro-stutter, while fixing many graphical issues",
+        "category": "performance",
+        "required": false,
+        "sizeKB": 1861.2
+      },
+      {
+        "filename": "trade-cycling-fabric-1.21.11-1.0.20.jar",
+        "path": "mods/1.21.11/trade-cycling-fabric-1.21.11-1.0.20.jar",
+        "id": "trade_cycling",
+        "name": "Trade Cycling",
+        "version": "1.21.11-1.0.20",
+        "description": "The trade cycling functionality from Easy Villagers.",
+        "category": "qol",
+        "required": false,
+        "sizeKB": 585.7
+      },
+      {
+        "filename": "veinminer-fabric-2.10.3+1.21.11.jar",
+        "path": "mods/1.21.11/veinminer-fabric-2.10.3+1.21.11.jar",
+        "id": "veinminer",
+        "name": "Veinminer",
+        "version": "2.10.3",
+        "description": "Mine the whole vein at the same time with a single block break",
+        "category": "gameplay",
+        "required": false,
+        "sizeKB": 603.9
+      },
+      {
+        "filename": "weaponry-fabric-3.1.0+1.21.11.jar",
+        "path": "mods/1.21.11/weaponry-fabric-3.1.0+1.21.11.jar",
+        "id": "weaponry",
+        "name": "Weaponry",
+        "version": "3.1.0+1.21.11",
+        "description": "Weaponry Extended (Hook Sword range di-buff +7 blok / ~10 blok).",
+        "category": "gameplay",
+        "required": true,
+        "sizeKB": 871.9
+      },
+      {
+        "filename": "yet_another_config_lib_v3-3.8.2+1.21.11-fabric.jar",
+        "path": "mods/1.21.11/yet_another_config_lib_v3-3.8.2+1.21.11-fabric.jar",
+        "id": "yet_another_config_lib_v3",
+        "name": "YetAnotherConfigLib",
+        "version": "3.8.2+1.21.11-fabric",
+        "description": "YetAnotherConfigLib (yacl) is just that. A builder-based configuration library for Minecraft.",
+        "category": "core",
+        "required": true,
+        "sizeKB": 1100.5
+      },
+      {
+        "filename": "zoomify-2.15.2+1.21.11.jar",
+        "path": "mods/1.21.11/zoomify-2.15.2+1.21.11.jar",
+        "id": "zoomify",
+        "name": "Zoomify",
+        "version": "2.15.2+1.21.11",
+        "description": "A zoom mod with infinite customizability.",
+        "category": "qol",
+        "required": false,
+        "sizeKB": 853.0
+      }
+    ]
+  }
+}

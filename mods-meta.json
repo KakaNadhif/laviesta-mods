@@ -1,0 +1,204 @@
+{
+  "packName": "La Viesta Modpack",
+  "serverIp": "play.laviesta.my.id",
+  "mcVersion": "1.21.11",
+  "loader": "Fabric",
+  "categories": [
+    {
+      "id": "core",
+      "name": "Wajib (Core & Library)",
+      "color": "#22c55e"
+    },
+    {
+      "id": "performance",
+      "name": "Performa (FPS Boost)",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "qol",
+      "name": "Quality of Life (QoL)",
+      "color": "#facc15"
+    },
+    {
+      "id": "visual",
+      "name": "Visual & Suasana",
+      "color": "#c084fc"
+    },
+    {
+      "id": "gameplay",
+      "name": "Gameplay & Konten",
+      "color": "#f97316"
+    }
+  ],
+  "mods": {
+    "1.21.11/AccurateBlockPlacement-Reborn-1.4.4+mc-1.21.9-1.21.11.jar": {
+      "category": "qol",
+      "required": false
+    },
+    "1.21.11/appleskin-fabric-mc1.21.11-3.0.8.jar": {
+      "category": "qol",
+      "required": false
+    },
+    "1.21.11/ArmorTrimItemFix-fabric-1.21.11-2.1.5.jar": {
+      "category": "visual",
+      "required": false
+    },
+    "1.21.11/blur-fabric-6.3.0+1.21.11.jar": {
+      "category": "visual",
+      "required": false
+    },
+    "1.21.11/cicada-lib-0.14.3+1.21.9-1.21.10.jar": {
+      "category": "core",
+      "required": true
+    },
+    "1.21.11/cloth-config-21.11.153-fabric.jar": {
+      "category": "core",
+      "required": true
+    },
+    "1.21.11/continuity-3.0.1-beta.1+1.21.11.jar": {
+      "category": "visual",
+      "required": false
+    },
+    "1.21.11/Controlling-fabric-1.21.11-29.0.1.jar": {
+      "category": "qol",
+      "required": false
+    },
+    "1.21.11/DetailArmorBarReconstructed-5.2.1+1.21.9_11-fabric.jar": {
+      "category": "visual",
+      "required": false
+    },
+    "1.21.11/dynamic-fps-3.11.6+minecraft-1.21.11-fabric.jar": {
+      "category": "performance",
+      "required": false
+    },
+    "1.21.11/entity_model_features-3.2.4-1.21.11-fabric.jar": {
+      "category": "visual",
+      "required": false
+    },
+    "1.21.11/entity_texture_features_1.21.11-fabric-7.1.jar": {
+      "category": "visual",
+      "required": false
+    },
+    "1.21.11/entityculling-fabric-1.10.2-mc1.21.11.jar": {
+      "category": "performance",
+      "required": false
+    },
+    "1.21.11/fabric-api-0.141.4+1.21.11.jar": {
+      "category": "core",
+      "required": true
+    },
+    "1.21.11/fabric-language-kotlin-1.13.12+kotlin.2.4.0.jar": {
+      "category": "core",
+      "required": true
+    },
+    "1.21.11/freecam-fabric-1.4.0+mc1.21.11.jar": {
+      "category": "qol",
+      "required": false
+    },
+    "1.21.11/Gamma-Utils-2.5.10+mc1.21.11.jar": {
+      "category": "qol",
+      "required": false
+    },
+    "1.21.11/ImmediatelyFast-Fabric-1.14.2+1.21.11.jar": {
+      "category": "performance",
+      "required": false
+    },
+    "1.21.11/InventoryProfilesNext-fabric-1.21.11-2.2.6.jar": {
+      "category": "qol",
+      "required": false
+    },
+    "1.21.11/iris-fabric-1.10.7+mc1.21.11.jar": {
+      "category": "visual",
+      "required": false
+    },
+    "1.21.11/Jade-1.21.11-Fabric-21.1.6.jar": {
+      "category": "qol",
+      "required": false
+    },
+    "1.21.11/jei-1.21.11-fabric-27.4.0.24.jar": {
+      "category": "qol",
+      "required": false
+    },
+    "1.21.11/journeymap-fabric-1.21.11-6.0.0-beta.86.jar": {
+      "category": "qol",
+      "required": false
+    },
+    "1.21.11/libIPN-fabric-1.21.11-6.6.3.jar": {
+      "category": "core",
+      "required": true
+    },
+    "1.21.11/lithium-fabric-0.21.4+mc1.21.11.jar": {
+      "category": "performance",
+      "required": false
+    },
+    "1.21.11/malilib-fabric-1.21.11-0.27.12.jar": {
+      "category": "core",
+      "required": true
+    },
+    "1.21.11/modmenu-17.0.0.jar": {
+      "category": "core",
+      "required": true
+    },
+    "1.21.11/MouseTweaks-fabric-mc1.21.11-2.30.jar": {
+      "category": "qol",
+      "required": false
+    },
+    "1.21.11/optigui-2.3.0-beta.10+1.21.9.jar": {
+      "category": "visual",
+      "required": false
+    },
+    "1.21.11/owo-lib-0.13.0+1.21.11.jar": {
+      "category": "core",
+      "required": true
+    },
+    "1.21.11/PresenceFootsteps-1.12.3+1.21.11.jar": {
+      "category": "visual",
+      "required": false
+    },
+    "1.21.11/Searchables-fabric-1.21.11-1.0.4.jar": {
+      "category": "core",
+      "required": true
+    },
+    "1.21.11/shulkerboxtooltip-fabric-5.2.16+1.21.11.jar": {
+      "category": "qol",
+      "required": false
+    },
+    "1.21.11/silk-all-1.11.5.jar": {
+      "category": "core",
+      "required": true
+    },
+    "1.21.11/smoothgui-fabric-1.21.10-1.1.0.jar": {
+      "category": "visual",
+      "required": false
+    },
+    "1.21.11/sodium-extra-fabric-0.8.3+mc1.21.11.jar": {
+      "category": "performance",
+      "required": false
+    },
+    "1.21.11/sodium-fabric-0.8.12+mc1.21.11.jar": {
+      "category": "performance",
+      "required": false
+    },
+    "1.21.11/trade-cycling-fabric-1.21.11-1.0.20.jar": {
+      "category": "qol",
+      "required": false
+    },
+    "1.21.11/veinminer-fabric-2.10.3+1.21.11.jar": {
+      "category": "gameplay",
+      "required": false
+    },
+    "1.21.11/yet_another_config_lib_v3-3.8.2+1.21.11-fabric.jar": {
+      "category": "core",
+      "required": true
+    },
+    "1.21.11/zoomify-2.15.2+1.21.11.jar": {
+      "category": "qol",
+      "required": false
+    },
+    "1.21.11/weaponry-fabric-3.1.0+1.21.11.jar": {
+      "category": "gameplay",
+      "required": true,
+      "description": "Weaponry Extended (Hook Sword range di-buff +7 blok / ~10 blok)."
+    }
+  }
+}

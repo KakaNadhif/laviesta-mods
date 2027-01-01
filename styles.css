@@ -1,0 +1,37 @@
+/* Vanilla Tweaks inspired card & scrollbar styles */
+.mod-card {
+  transition: transform 0.12s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.mod-card:hover {
+  transform: translateY(-1px);
+}
+
+.mod-card.selected {
+  border-color: #4ade80;
+  background-color: rgba(34, 197, 94, 0.1);
+}
+
+.mod-card.required-card {
+  border-color: rgba(74, 222, 128, 0.65);
+  background-color: rgba(34, 197, 94, 0.08);
+}
+
+/* Custom slim scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #16191d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #343b46;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4b5563;
+}
