@@ -571,7 +571,7 @@
         "description": "Weaponry Extended (Hook Sword range di-buff +7 blok / ~10 blok).",
         "category": "gameplay",
         "required": true,
-        "sizeKB": 877.6
+        "sizeKB": 878.4
       },
       {
         "filename": "yet_another_config_lib_v3-3.8.2+1.21.11-fabric.jar",
