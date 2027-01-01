@@ -68,6 +68,28 @@
         "sizeKB": 310.1
       },
       {
+        "filename": "balm-fabric-1.21.11-21.11.9.1.jar",
+        "path": "mods/1.21.11/balm-fabric-1.21.11-21.11.9.1.jar",
+        "id": "balm",
+        "name": "Balm",
+        "version": "21.11.9.1",
+        "description": "Abstraction Layer (but not really) for Blay's multiplatform mods",
+        "category": "core",
+        "required": true,
+        "sizeKB": 852.6
+      },
+      {
+        "filename": "BiomesOPlenty-fabric-1.21.11-21.11.0.31.jar",
+        "path": "mods/1.21.11/BiomesOPlenty-fabric-1.21.11-21.11.0.31.jar",
+        "id": "biomesoplenty",
+        "name": "BiomesOPlenty",
+        "version": "21.11.0.31",
+        "description": "Adds over 50 new biomes, blocks, and more!",
+        "category": "gameplay",
+        "required": true,
+        "sizeKB": 22501.4
+      },
+      {
         "filename": "blur-fabric-6.3.0+1.21.11.jar",
         "path": "mods/1.21.11/blur-fabric-6.3.0+1.21.11.jar",
         "id": "blur",
@@ -121,6 +143,17 @@
         "category": "qol",
         "required": false,
         "sizeKB": 81.3
+      },
+      {
+        "filename": "CustomSkinLoader_Universal-15.2.jar",
+        "path": "mods/1.21.11/CustomSkinLoader_Universal-15.2.jar",
+        "id": "customskinloader-bootstrap",
+        "name": "CustomSkinLoader Bootstrap",
+        "version": "15.2",
+        "description": "Custom Skin Loader for Minecraft",
+        "category": "qol",
+        "required": false,
+        "sizeKB": 219.7
       },
       {
         "filename": "DetailArmorBarReconstructed-5.2.1+1.21.9_11-fabric.jar",
@@ -200,6 +233,17 @@
         "sizeKB": 7887.5
       },
       {
+        "filename": "ForgeConfigAPIPort-v21.11.1-mc1.21.11-Fabric.jar",
+        "path": "mods/1.21.11/ForgeConfigAPIPort-v21.11.1-mc1.21.11-Fabric.jar",
+        "id": "forgeconfigapiport",
+        "name": "Forge Config API Port",
+        "version": "21.11.1",
+        "description": "Provides NeoForge's & Forge's config systems to other modding ecosystems. Designed for a multi-loader architecture.",
+        "category": "core",
+        "required": true,
+        "sizeKB": 584.0
+      },
+      {
         "filename": "freecam-fabric-1.4.0+mc1.21.11.jar",
         "path": "mods/1.21.11/freecam-fabric-1.4.0+mc1.21.11.jar",
         "id": "freecam",
@@ -220,6 +264,17 @@
         "category": "qol",
         "required": false,
         "sizeKB": 99.6
+      },
+      {
+        "filename": "GlitchCore-fabric-1.21.11-21.11.0.4.jar",
+        "path": "mods/1.21.11/GlitchCore-fabric-1.21.11-21.11.0.4.jar",
+        "id": "glitchcore",
+        "name": "GlitchCore",
+        "version": "21.11.0.4",
+        "description": "A library mod aimed at abstracting mod loaders and providing various utilities for our mods.",
+        "category": "core",
+        "required": true,
+        "sizeKB": 334.7
       },
       {
         "filename": "ImmediatelyFast-Fabric-1.14.2+1.21.11.jar",
@@ -442,6 +497,17 @@
         "sizeKB": 1861.2
       },
       {
+        "filename": "TerraBlender-fabric-1.21.11-21.11.0.0.jar",
+        "path": "mods/1.21.11/TerraBlender-fabric-1.21.11-21.11.0.0.jar",
+        "id": "terrablender",
+        "name": "TerraBlender",
+        "version": "21.11.0.0",
+        "description": "A library mod for adding biomes in a simple and compatible manner with Minecraft's new biome/terrain system.",
+        "category": "core",
+        "required": true,
+        "sizeKB": 333.3
+      },
+      {
         "filename": "trade-cycling-fabric-1.21.11-1.0.20.jar",
         "path": "mods/1.21.11/trade-cycling-fabric-1.21.11-1.0.20.jar",
         "id": "trade_cycling",
@@ -453,6 +519,17 @@
         "sizeKB": 585.7
       },
       {
+        "filename": "travelersbackpack-fabric-1.21.11-10.11.12.jar",
+        "path": "mods/1.21.11/travelersbackpack-fabric-1.21.11-10.11.12.jar",
+        "id": "travelersbackpack",
+        "name": "Traveler's Backpack",
+        "version": "10.11.12",
+        "description": "Unique and upgradeable backpacks with customization, Trinkets/Accessories integration and more!",
+        "category": "gameplay",
+        "required": true,
+        "sizeKB": 1582.4
+      },
+      {
         "filename": "veinminer-fabric-2.10.3+1.21.11.jar",
         "path": "mods/1.21.11/veinminer-fabric-2.10.3+1.21.11.jar",
         "id": "veinminer",
@@ -462,6 +539,28 @@
         "category": "gameplay",
         "required": false,
         "sizeKB": 603.9
+      },
+      {
+        "filename": "voicechat-fabric-1.21.11-2.6.22.jar",
+        "path": "mods/1.21.11/voicechat-fabric-1.21.11-2.6.22.jar",
+        "id": "voicechat",
+        "name": "Simple Voice Chat",
+        "version": "1.21.11-2.6.22",
+        "description": "A working voice chat in Minecraft!",
+        "category": "core",
+        "required": true,
+        "sizeKB": 5460.1
+      },
+      {
+        "filename": "waystones-fabric-1.21.11-21.11.9.jar",
+        "path": "mods/1.21.11/waystones-fabric-1.21.11-21.11.9.jar",
+        "id": "waystones",
+        "name": "Waystones",
+        "version": "21.11.9",
+        "description": "Teleport back to activated waystones. For Survival, Adventure or Servers.",
+        "category": "gameplay",
+        "required": true,
+        "sizeKB": 911.2
       },
       {
         "filename": "weaponry-fabric-3.1.0+1.21.11.jar",

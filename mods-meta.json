@@ -199,6 +199,42 @@
       "category": "gameplay",
       "required": true,
       "description": "Weaponry Extended (Hook Sword range di-buff +7 blok / ~10 blok)."
+    },
+    "1.21.11/BiomesOPlenty-fabric-1.21.11-21.11.0.31.jar": {
+      "category": "gameplay",
+      "required": true
+    },
+    "1.21.11/GlitchCore-fabric-1.21.11-21.11.0.4.jar": {
+      "category": "core",
+      "required": true
+    },
+    "1.21.11/TerraBlender-fabric-1.21.11-21.11.0.0.jar": {
+      "category": "core",
+      "required": true
+    },
+    "1.21.11/ForgeConfigAPIPort-v21.11.1-mc1.21.11-Fabric.jar": {
+      "category": "core",
+      "required": true
+    },
+    "1.21.11/balm-fabric-1.21.11-21.11.9.1.jar": {
+      "category": "core",
+      "required": true
+    },
+    "1.21.11/waystones-fabric-1.21.11-21.11.9.jar": {
+      "category": "gameplay",
+      "required": true
+    },
+    "1.21.11/travelersbackpack-fabric-1.21.11-10.11.12.jar": {
+      "category": "gameplay",
+      "required": true
+    },
+    "1.21.11/voicechat-fabric-1.21.11-2.6.22.jar": {
+      "category": "core",
+      "required": true
+    },
+    "1.21.11/CustomSkinLoader_Universal-15.2.jar": {
+      "category": "qol",
+      "required": false
     }
   }
 }
